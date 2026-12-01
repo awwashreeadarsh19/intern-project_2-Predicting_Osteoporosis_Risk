@@ -1,0 +1,51 @@
+Role,Model,Population,Feature,Minimum,Maximum,Probability Difference,Difference (pp)
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Alcohol Consumption,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Body Weight,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Calcium Intake,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Family History,0.21888667992047706,0.22581179589131872,0.0069251159708416665,0.6925115970841667
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Gender,0.22366769204427464,0.2254283158855723,0.0017606238412976594,0.17606238412976594
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Hormonal Changes,0.21194908471250418,0.23708246082179202,0.02513337610928784,2.513337610928784
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medical Conditions,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medications,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Physical Activity,0.22266401590457252,0.22266401590457252,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Prior Fractures,0.21311262857636787,0.23531086210012647,0.022198233523758604,2.2198233523758604
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Race/Ethnicity,0.21819085487077533,0.2288767395626242,0.010685884691848863,1.0685884691848861
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Smoking,0.2188686065425628,0.22788270377733594,0.009014097234773144,0.9014097234773144
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Vitamin D Intake,0.2089538557888897,0.2423708634984458,0.03341700770955611,3.341700770955611
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Alcohol Consumption,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Body Weight,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Calcium Intake,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Family History,0.4978913738019169,0.5023429179978701,0.004451544195953228,0.44515441959532276
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Gender,0.5009646633843707,0.5020964126395436,0.001131749255172898,0.1131749255172898
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Hormonal Changes,0.4934318078088046,0.5095878310458293,0.016156023237024697,1.6156023237024697
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medical Conditions,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medications,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Physical Activity,0.5003194888178913,0.5003194888178913,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Prior Fractures,0.4941797471871093,0.5084490270113273,0.01426927982421805,1.426927982421805
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Race/Ethnicity,0.4974440894568689,0.5043130990415334,0.0068690095846645205,0.686900958466452
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Smoking,0.49787975602672085,0.5036741214057509,0.005794365379029998,0.5794365379029998
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Vitamin D Intake,0.49150644020678785,0.512987277111461,0.021480836904673117,2.1480836904673115
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Alcohol Consumption,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Body Weight,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Calcium Intake,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Family History,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Gender,0.22366769204427464,0.2254283158855723,0.0017606238412976594,0.17606238412976594
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medical Conditions,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medications,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Physical Activity,0.22266401590457255,0.22266401590457255,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Prior Fractures,0.21669980119284293,0.22815380444605093,0.011454003253208,1.1454003253208
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Race/Ethnicity,0.21819085487077533,0.22887673956262422,0.01068588469184889,1.068588469184889
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Smoking,0.21886860654256282,0.22788270377733594,0.009014097234773116,0.9014097234773116
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Vitamin D Intake,0.21552731823998955,0.234888223108899,0.019360904868909456,1.9360904868909456
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Alcohol Consumption,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Body Weight,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Calcium Intake,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Family History,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Gender,0.5009646633843708,0.5020964126395436,0.001131749255172787,0.1131749255172787
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medical Conditions,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medications,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Physical Activity,0.5003194888178913,0.5003194888178913,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Prior Fractures,0.4964856230031949,0.5038483880336916,0.00736276503049671,0.736276503049671
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Race/Ethnicity,0.497444089456869,0.5043130990415334,0.0068690095846644095,0.686900958466441
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Smoking,0.4978797560267209,0.5036741214057509,0.005794365379029942,0.5794365379029942
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Vitamin D Intake,0.49573193747567373,0.5081773498067427,0.012445412331068939,1.244541233106894

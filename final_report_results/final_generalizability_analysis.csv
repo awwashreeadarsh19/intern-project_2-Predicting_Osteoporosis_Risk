@@ -1,0 +1,7 @@
+Evaluation,F1-score
+Nested OOF,0.9057
+Held-out Test,0.9081
+Unseen-Age Validation,0.7729
+Overlapping-Age OOF,0.5687
+Overlapping-Age Test,0.5479
+Unseen Overlapping-Age,0.374

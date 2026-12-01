@@ -1,0 +1,25 @@
+Component,Result
+Training observations,1565
+Held-out test observations,393
+Cross-validation folds,5
+Baseline algorithms including Dummy,5
+Feature configurations,7
+Total baseline model combinations,35
+Baseline cross-validation fits,175
+Primary selection metric,f1
+Best all-feature baseline model,Decision Tree
+Best all-feature baseline F1-score,0.8448
+Best overall baseline model,Random Forest
+Best overall feature configuration,C_Age_Only
+Best overall CV accuracy,0.9137
+Best overall CV precision,1.0
+Best overall CV recall,0.8276
+Best overall CV F1-score,0.9052
+Best overall CV ROC-AUC,0.9218
+Best overall CV F1 standard deviation,0.0243
+Best overall F1 generalization gap,0.0004
+Overlapping age training observations,1006
+Best all-feature overlapping-age model,Decision Tree
+Best all-feature overlapping-age F1-score,0.4919
+Proposed hyperparameter tuning combinations,12
+Held-out test used for model evaluation,No

@@ -1,0 +1,59 @@
+Role,Model,Transformed Feature,Original Feature,Mean Absolute SHAP
+Primary_Model,Age-only Decision Tree,numerical__Age,Age,0.41117130457006695
+Age_Only_Comparison,Age-only Random Forest,numerical__Age,Age,0.4120798109117273
+Multivariable_Alternative,Without-Hormonal Decision Tree,numerical__Age,Age,0.40846882202209994
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Gender_Female,Gender,0.006323587191697642
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Gender_Male,Gender,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Family History_No,Family History,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Family History_Yes,Family History,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Race/Ethnicity_African American,Race/Ethnicity,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Race/Ethnicity_Asian,Race/Ethnicity,0.0033842214391702936
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Race/Ethnicity_Caucasian,Race/Ethnicity,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Body Weight_Normal,Body Weight,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Body Weight_Underweight,Body Weight,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Calcium Intake_Adequate,Calcium Intake,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Calcium Intake_Low,Calcium Intake,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Vitamin D Intake_Insufficient,Vitamin D Intake,0.009194719884620912
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Vitamin D Intake_Sufficient,Vitamin D Intake,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Physical Activity_Active,Physical Activity,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Physical Activity_Sedentary,Physical Activity,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Smoking_No,Smoking,0.0028714158439817634
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Smoking_Yes,Smoking,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Alcohol Consumption_Moderate,Alcohol Consumption,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Alcohol Consumption_None,Alcohol Consumption,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Medical Conditions_Hyperthyroidism,Medical Conditions,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Medical Conditions_None,Medical Conditions,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Medical Conditions_Rheumatoid Arthritis,Medical Conditions,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Medications_Corticosteroids,Medications,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Medications_None,Medications,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Prior Fractures_No,Prior Fractures,0.00442919451021751
+Multivariable_Alternative,Without-Hormonal Decision Tree,categorical__Prior Fractures_Yes,Prior Fractures,0.0
+Full_Feature_Reference,All-feature Decision Tree,numerical__Age,Age,0.40516173500716157
+Full_Feature_Reference,All-feature Decision Tree,categorical__Gender_Female,Gender,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Gender_Male,Gender,0.006323587191697642
+Full_Feature_Reference,All-feature Decision Tree,categorical__Hormonal Changes_Normal,Hormonal Changes,0.009466082034615644
+Full_Feature_Reference,All-feature Decision Tree,categorical__Hormonal Changes_Postmenopausal,Hormonal Changes,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Family History_No,Family History,0.00362046326601219
+Full_Feature_Reference,All-feature Decision Tree,categorical__Family History_Yes,Family History,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Race/Ethnicity_African American,Race/Ethnicity,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Race/Ethnicity_Asian,Race/Ethnicity,0.0033842214391702936
+Full_Feature_Reference,All-feature Decision Tree,categorical__Race/Ethnicity_Caucasian,Race/Ethnicity,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Body Weight_Normal,Body Weight,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Body Weight_Underweight,Body Weight,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Calcium Intake_Adequate,Calcium Intake,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Calcium Intake_Low,Calcium Intake,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Vitamin D Intake_Insufficient,Vitamin D Intake,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Vitamin D Intake_Sufficient,Vitamin D Intake,0.013970590182781812
+Full_Feature_Reference,All-feature Decision Tree,categorical__Physical Activity_Active,Physical Activity,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Physical Activity_Sedentary,Physical Activity,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Smoking_No,Smoking,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Smoking_Yes,Smoking,0.0028714158439817634
+Full_Feature_Reference,All-feature Decision Tree,categorical__Alcohol Consumption_Moderate,Alcohol Consumption,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Alcohol Consumption_None,Alcohol Consumption,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Medical Conditions_Hyperthyroidism,Medical Conditions,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Medical Conditions_None,Medical Conditions,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Medical Conditions_Rheumatoid Arthritis,Medical Conditions,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Medications_Corticosteroids,Medications,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Medications_None,Medications,0.0
+Full_Feature_Reference,All-feature Decision Tree,categorical__Prior Fractures_No,Prior Fractures,0.0048742181887177615
+Full_Feature_Reference,All-feature Decision Tree,categorical__Prior Fractures_Yes,Prior Fractures,0.00442919451021751

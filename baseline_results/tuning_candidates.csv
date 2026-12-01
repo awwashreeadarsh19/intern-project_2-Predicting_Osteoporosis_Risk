@@ -1,0 +1,13 @@
+Model,Feature Configuration,Number of Features
+Logistic Regression,A_All_Features,14
+Logistic Regression,B_Without_Hormonal,13
+Logistic Regression,F_Without_Race,13
+Decision Tree,A_All_Features,14
+Decision Tree,B_Without_Hormonal,13
+Decision Tree,C_Age_Only,1
+Random Forest,A_All_Features,14
+Random Forest,B_Without_Hormonal,13
+Random Forest,C_Age_Only,1
+SVC,A_All_Features,14
+SVC,B_Without_Hormonal,13
+SVC,C_Age_Only,1

@@ -1,0 +1,5 @@
+Model,Age Importance (%),Other Features Importance (%),Non-Zero Importance Features
+Age-only Decision Tree,100.0,0.0,1
+Age-only Random Forest,100.0,0.0,1
+Without-Hormonal Decision Tree,98.04279578161254,1.957204218387476,6
+All-feature Decision Tree,96.83718940299144,3.1628105970085563,8

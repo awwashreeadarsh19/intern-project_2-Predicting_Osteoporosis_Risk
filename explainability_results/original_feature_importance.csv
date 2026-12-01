@@ -1,0 +1,30 @@
+Role,Model,Original Feature,Importance,Importance (%)
+Age_Only_Comparison,Age-only Random Forest,Age,1.0,100.0
+Full_Feature_Reference,All-feature Decision Tree,Age,0.9683718940299144,96.83718940299144
+Full_Feature_Reference,All-feature Decision Tree,Gender,0.006475215741819354,0.6475215741819353
+Full_Feature_Reference,All-feature Decision Tree,Prior Fractures,0.006181838989432042,0.6181838989432041
+Full_Feature_Reference,All-feature Decision Tree,Vitamin D Intake,0.004272585011989931,0.4272585011989931
+Full_Feature_Reference,All-feature Decision Tree,Family History,0.003868233744973149,0.3868233744973149
+Full_Feature_Reference,All-feature Decision Tree,Smoking,0.003730626362880506,0.3730626362880506
+Full_Feature_Reference,All-feature Decision Tree,Race/Ethnicity,0.003672060799883949,0.3672060799883949
+Full_Feature_Reference,All-feature Decision Tree,Hormonal Changes,0.0034275453191066323,0.34275453191066324
+Full_Feature_Reference,All-feature Decision Tree,Alcohol Consumption,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Body Weight,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Calcium Intake,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Medical Conditions,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Medications,0.0,0.0
+Full_Feature_Reference,All-feature Decision Tree,Physical Activity,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age,0.9804279578161254,98.04279578161254
+Multivariable_Alternative,Without-Hormonal Decision Tree,Gender,0.006555831065843246,0.6555831065843245
+Multivariable_Alternative,Without-Hormonal Decision Tree,Smoking,0.003777072020453482,0.3777072020453482
+Multivariable_Alternative,Without-Hormonal Decision Tree,Race/Ethnicity,0.0037177773262548376,0.37177773262548375
+Multivariable_Alternative,Without-Hormonal Decision Tree,Prior Fractures,0.0033916565081623016,0.3391656508162302
+Multivariable_Alternative,Without-Hormonal Decision Tree,Vitamin D Intake,0.002129705263160891,0.2129705263160891
+Multivariable_Alternative,Without-Hormonal Decision Tree,Alcohol Consumption,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Body Weight,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Calcium Intake,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Family History,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Medical Conditions,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Medications,0.0,0.0
+Multivariable_Alternative,Without-Hormonal Decision Tree,Physical Activity,0.0,0.0
+Primary_Model,Age-only Decision Tree,Age,1.0,100.0

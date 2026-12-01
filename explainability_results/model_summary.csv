@@ -1,0 +1,5 @@
+Role,Model,Algorithm,Number of Predictors,Predictors,Threshold
+Primary_Model,Age-only Decision Tree,DecisionTreeClassifier,1,Age,0.5
+Age_Only_Comparison,Age-only Random Forest,RandomForestClassifier,1,Age,0.5
+Multivariable_Alternative,Without-Hormonal Decision Tree,DecisionTreeClassifier,13,"Age, Gender, Family History, Race/Ethnicity, Body Weight, Calcium Intake, Vitamin D Intake, Physical Activity, Smoking, Alcohol Consumption, Medical Conditions, Medications, Prior Fractures",0.5
+Full_Feature_Reference,All-feature Decision Tree,DecisionTreeClassifier,14,"Age, Gender, Hormonal Changes, Family History, Race/Ethnicity, Body Weight, Calcium Intake, Vitamin D Intake, Physical Activity, Smoking, Alcohol Consumption, Medical Conditions, Medications, Prior Fractures",0.5

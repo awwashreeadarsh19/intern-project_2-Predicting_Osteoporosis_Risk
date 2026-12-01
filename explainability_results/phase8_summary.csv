@@ -1,0 +1,27 @@
+Component,Result
+Models Explained,4
+Primary Model,Age-only Decision Tree
+Primary Predictors,1
+Primary Tree Depth,9
+Primary Tree Nodes,33
+Primary Tree Leaves,17
+Primary Pure Leaf Samples (%),41.405750798722046
+Multivariable Age Importance (%),98.04279578161254
+Full-Feature Age Importance (%),96.83718940299144
+Primary Decreasing Age Transitions,6
+Primary Test F1,0.9081
+Primary Test Recall,0.8316
+Primary Test False Negatives,33
+Primary Overlapping-Age Test Recall,0.3774
+Previous Nested OOF F1,0.9057
+Unseen-Age Validation F1,0.7728852838933952
+Unseen-Age Validation Recall,0.8518518518518519
+Previous Overlapping-Age OOF F1,0.5687
+Unseen Overlapping-Age F1,0.37398373983739835
+Unseen Overlapping-Age Recall,0.5133928571428571
+Unseen-Age Validation Folds,73
+Hyperparameters Changed,No
+Primary Model Changed,No
+Classification Threshold Changed,No
+Test Data Used for Additional Tuning,No
+Clinical Validation Established,No

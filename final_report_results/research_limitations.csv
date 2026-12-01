@@ -1,0 +1,10 @@
+Limitation,Investigation or Mitigation,Fully Resolved
+Age-related class separation,Overlapping-age subgroup evaluation,No
+Non-monotonic age predictions,Tree interpretation and unseen-age validation,No
+Repeated patient identifiers,ID exclusion and predictor-profile grouping,No
+Hormonal status inconsistencies,Models with and without Hormonal Changes,No
+Weak categorical associations,Statistical testing and feature ablation,No
+Balanced target distribution,Documented prevalence limitation,No
+No longitudinal information,Restricted objective to current status classification,No
+No external clinical validation,Restricted model to research use,No
+EDA before data splitting,Documented exploratory exposure,No

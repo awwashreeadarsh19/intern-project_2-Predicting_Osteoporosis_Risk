@@ -1,0 +1,36 @@
+Component,Result
+Project,Predicting Osteoporosis Risk
+Organization,First Quadrant Labs
+Dataset Observations,1958
+Candidate Predictors,14
+Training Observations,1565
+Testing Observations,393
+Baseline Configurations,35
+Tuned Configurations,16
+Primary Model,Decision Tree
+Feature Configuration,C_Age_Only
+Number of Predictors,1
+Classification Threshold,0.5
+Nested OOF F1,0.9057
+Test Accuracy,0.916
+Test Precision,1.0
+Test Recall,0.8316
+Test F1-score,0.9081
+Test Specificity,1.0
+Test Balanced Accuracy,0.9158
+Test ROC-AUC,0.9268
+Test Average Precision,0.95
+Test MCC,0.844
+True Negative,197
+False Positive,0
+False Negative,33
+True Positive,163
+Overlapping-Age Test Recall,0.3774
+Overlapping-Age Test F1,0.5479
+Unseen-Age Validation F1,0.7729
+Unseen-Age Validation Recall,0.8519
+Unseen Overlapping-Age F1,0.374
+Unseen Overlapping-Age Recall,0.5134
+Multivariable Age Importance (%),98.0428
+Clinical Validation Established,No
+Future Disease Onset Prediction,Not Supported

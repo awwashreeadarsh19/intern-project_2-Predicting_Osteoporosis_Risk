@@ -1,0 +1,29 @@
+Feature,Category,Actual Positives,False Negatives,True Positives,False Negative Rate (%)
+Gender,Female,22,16,6,72.72727272727273
+Gender,Male,31,17,14,54.83870967741935
+Hormonal Changes,Normal,32,20,12,62.5
+Hormonal Changes,Postmenopausal,21,13,8,61.904761904761905
+Family History,No,25,19,6,76.0
+Family History,Yes,28,14,14,50.0
+Race/Ethnicity,African American,13,7,6,53.84615384615385
+Race/Ethnicity,Asian,22,15,7,68.18181818181817
+Race/Ethnicity,Caucasian,18,11,7,61.111111111111114
+Body Weight,Normal,22,16,6,72.72727272727273
+Body Weight,Underweight,31,17,14,54.83870967741935
+Calcium Intake,Adequate,30,16,14,53.333333333333336
+Calcium Intake,Low,23,17,6,73.91304347826086
+Vitamin D Intake,Insufficient,33,21,12,63.63636363636363
+Vitamin D Intake,Sufficient,20,12,8,60.0
+Physical Activity,Active,30,20,10,66.66666666666666
+Physical Activity,Sedentary,23,13,10,56.52173913043478
+Smoking,No,30,20,10,66.66666666666666
+Smoking,Yes,23,13,10,56.52173913043478
+Alcohol Consumption,Moderate,27,17,10,62.96296296296296
+Alcohol Consumption,None,26,16,10,61.53846153846154
+Medical Conditions,Hyperthyroidism,22,15,7,68.18181818181817
+Medical Conditions,None,19,13,6,68.42105263157895
+Medical Conditions,Rheumatoid Arthritis,12,5,7,41.66666666666667
+Medications,Corticosteroids,33,23,10,69.6969696969697
+Medications,None,20,10,10,50.0
+Prior Fractures,No,23,14,9,60.86956521739131
+Prior Fractures,Yes,30,19,11,63.33333333333333

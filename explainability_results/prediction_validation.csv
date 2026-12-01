@@ -1,0 +1,5 @@
+Model,Observations,Identical to Phase 7,Accuracy,F1-score
+Age-only Decision Tree,393,True,0.916030534351145,0.9080779944289693
+Age-only Random Forest,393,True,0.916030534351145,0.9080779944289693
+Without-Hormonal Decision Tree,393,True,0.9083969465648855,0.9
+All-feature Decision Tree,393,True,0.8956743002544529,0.888283378746594

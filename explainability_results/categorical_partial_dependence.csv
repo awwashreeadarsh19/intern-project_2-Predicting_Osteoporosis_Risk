@@ -1,0 +1,109 @@
+Role,Model,Population,Feature,Category,Mean Positive Probability
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Gender,Female,0.5009646633843708
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Gender,Male,0.5020964126395436
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Family History,Yes,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Family History,No,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Race/Ethnicity,Asian,0.5043130990415334
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Race/Ethnicity,Caucasian,0.497444089456869
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Race/Ethnicity,African American,0.497444089456869
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Body Weight,Underweight,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Body Weight,Normal,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Calcium Intake,Low,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Calcium Intake,Adequate,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Vitamin D Intake,Sufficient,0.5081773498067427
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Vitamin D Intake,Insufficient,0.49573193747567373
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Physical Activity,Sedentary,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Physical Activity,Active,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Smoking,Yes,0.4978797560267209
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Smoking,No,0.5036741214057509
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Alcohol Consumption,Moderate,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Alcohol Consumption,None,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medical Conditions,Rheumatoid Arthritis,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medical Conditions,None,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medical Conditions,Hyperthyroidism,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medications,Corticosteroids,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Medications,None,0.5003194888178913
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Prior Fractures,Yes,0.5038483880336916
+Multivariable_Alternative,Without-Hormonal Decision Tree,Full Age Range,Prior Fractures,No,0.4964856230031949
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Gender,Female,0.22366769204427464
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Gender,Male,0.2254283158855723
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Family History,Yes,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Family History,No,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Race/Ethnicity,Asian,0.22887673956262422
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Race/Ethnicity,Caucasian,0.21819085487077533
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Race/Ethnicity,African American,0.21819085487077533
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Body Weight,Underweight,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Body Weight,Normal,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Calcium Intake,Low,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Calcium Intake,Adequate,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Vitamin D Intake,Sufficient,0.234888223108899
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Vitamin D Intake,Insufficient,0.21552731823998955
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Physical Activity,Sedentary,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Physical Activity,Active,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Smoking,Yes,0.21886860654256282
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Smoking,No,0.22788270377733594
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Alcohol Consumption,Moderate,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Alcohol Consumption,None,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medical Conditions,Rheumatoid Arthritis,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medical Conditions,None,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medical Conditions,Hyperthyroidism,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medications,Corticosteroids,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Medications,None,0.22266401590457255
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Prior Fractures,Yes,0.22815380444605093
+Multivariable_Alternative,Without-Hormonal Decision Tree,Age 18-38,Prior Fractures,No,0.21669980119284293
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Gender,Female,0.5009646633843707
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Gender,Male,0.5020964126395436
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Hormonal Changes,Normal,0.4934318078088046
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Hormonal Changes,Postmenopausal,0.5095878310458293
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Family History,Yes,0.4978913738019169
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Family History,No,0.5023429179978701
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Race/Ethnicity,Asian,0.5043130990415334
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Race/Ethnicity,Caucasian,0.4974440894568689
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Race/Ethnicity,African American,0.4974440894568689
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Body Weight,Underweight,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Body Weight,Normal,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Calcium Intake,Low,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Calcium Intake,Adequate,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Vitamin D Intake,Sufficient,0.512987277111461
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Vitamin D Intake,Insufficient,0.49150644020678785
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Physical Activity,Sedentary,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Physical Activity,Active,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Smoking,Yes,0.49787975602672085
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Smoking,No,0.5036741214057509
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Alcohol Consumption,Moderate,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Alcohol Consumption,None,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medical Conditions,Rheumatoid Arthritis,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medical Conditions,None,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medical Conditions,Hyperthyroidism,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medications,Corticosteroids,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Medications,None,0.5003194888178913
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Prior Fractures,Yes,0.5084490270113273
+Full_Feature_Reference,All-feature Decision Tree,Full Age Range,Prior Fractures,No,0.4941797471871093
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Gender,Female,0.22366769204427464
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Gender,Male,0.2254283158855723
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Hormonal Changes,Normal,0.21194908471250418
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Hormonal Changes,Postmenopausal,0.23708246082179202
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Family History,Yes,0.21888667992047706
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Family History,No,0.22581179589131872
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Race/Ethnicity,Asian,0.2288767395626242
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Race/Ethnicity,Caucasian,0.21819085487077533
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Race/Ethnicity,African American,0.21819085487077533
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Body Weight,Underweight,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Body Weight,Normal,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Calcium Intake,Low,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Calcium Intake,Adequate,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Vitamin D Intake,Sufficient,0.2423708634984458
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Vitamin D Intake,Insufficient,0.2089538557888897
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Physical Activity,Sedentary,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Physical Activity,Active,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Smoking,Yes,0.2188686065425628
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Smoking,No,0.22788270377733594
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Alcohol Consumption,Moderate,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Alcohol Consumption,None,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medical Conditions,Rheumatoid Arthritis,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medical Conditions,None,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medical Conditions,Hyperthyroidism,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medications,Corticosteroids,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Medications,None,0.22266401590457252
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Prior Fractures,Yes,0.23531086210012647
+Full_Feature_Reference,All-feature Decision Tree,Age 18-38,Prior Fractures,No,0.21311262857636787

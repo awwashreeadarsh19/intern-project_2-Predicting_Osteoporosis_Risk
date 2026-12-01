@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+Age-only Decision Tree,0.916,1.0,0.8316,0.9081,0.9268
+Age-only Random Forest,0.916,1.0,0.8316,0.9081,0.9268
+Multivariable Decision Tree,0.9084,0.9878,0.8265,0.9,0.9324
+Full-feature Decision Tree,0.8957,0.9532,0.8316,0.8883,0.928
+Recall-oriented Random Forest,0.8244,0.7797,0.9031,0.8369,0.9268

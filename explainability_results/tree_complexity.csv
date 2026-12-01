@@ -1,0 +1,4 @@
+Model,Original Predictors,Maximum Allowed Depth,Actual Tree Depth,Total Nodes,Leaf Nodes,Internal Nodes,Transformed Features Used,Pure Leaf Nodes,Pure Leaf Samples,Pure Leaf Samples (%)
+Age-only Decision Tree,1,10.0,9,33,17,16,1,5,648,41.405750798722046
+Without-Hormonal Decision Tree,13,,11,31,16,15,6,4,639,40.83067092651757
+All-feature Decision Tree,14,,11,39,20,19,9,4,639,40.83067092651757

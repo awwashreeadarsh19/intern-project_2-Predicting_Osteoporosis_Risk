@@ -1,0 +1,5 @@
+Model,Age Transitions,Increasing Transitions,Decreasing Transitions,Unchanged Transitions,Largest Increase (pp),Largest Decrease (pp)
+Age-only Decision Tree,72,10,6,56,87.36842105263159,-89.10891089108911
+Age-only Random Forest,72,11,6,55,87.32774364281094,-89.09047623352863
+Without-Hormonal Decision Tree,72,5,4,63,87.36842105263159,-87.36842105263159
+All-feature Decision Tree,72,5,4,63,87.36842105263159,-87.36842105263159
