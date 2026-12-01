@@ -1,0 +1,27 @@
+Component,Result
+Training observations,1565
+Reserved test observations,393
+Algorithms optimized,4
+Feature configurations optimized,4
+Total completed grid searches,16
+Total grid search CV fits,9960
+Cross-validation folds,5
+Primary optimization metric,f1
+Best GridSearch model,Random Forest
+Best GridSearch configuration,C_Age_Only
+Best GridSearch CV F1,0.9052
+Best GridSearch CV Recall,0.8271
+Best GridSearch CV Accuracy,0.9137
+Best GridSearch CV ROC-AUC,0.9213
+Nested CV candidates,4
+Best nested OOF model,Decision Tree
+Best nested OOF configuration,C_Age_Only
+Best nested OOF F1,0.9057
+Proposed threshold for leading nested candidate,0.5
+Threshold-selected F1,0.9057
+Threshold-selected Recall,0.8276
+Overlapping Age F1,0.5687
+Overlapping Age Recall,0.3973
+Held-out test used for tuning,No
+Held-out test used for evaluation,No
+Final model selection status,Pending candidate review

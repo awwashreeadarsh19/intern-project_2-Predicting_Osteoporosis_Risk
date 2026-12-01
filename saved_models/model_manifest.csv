@@ -1,0 +1,6 @@
+Role,Model,Number of Predictors,Threshold,File Name,File Size (KB),SHA256,Status
+Primary_Model,Decision Tree,1,0.5,primary_model.joblib,3.6767578125,f2d07afe7c38028fcb29c019c56daef6757aeead4fe58aa9a2ecbc126e22a330,Saved
+Age_Only_Comparison,Random Forest,1,0.5,age_only_comparison.joblib,94.9990234375,48b418cf44c8ee77e282cdeb0ae346e1efc175587568b6fd4b0598427d52d56a,Saved
+Multivariable_Alternative,Decision Tree,13,0.5,multivariable_alternative.joblib,4.677734375,711b1f9249ac216a0d26443d0731d7175a5cbcc200dd82c2adbf3d6c24740c8a,Saved
+Full_Feature_Reference,Decision Tree,14,0.5,full_feature_reference.joblib,4.939453125,f1bdd8a6979e595906276448a89cdd6315dc2c9b9520f50056deea443a1d07a6,Saved
+Recall_Oriented_Alternative,Random Forest,1,0.16,recall_oriented_alternative.joblib,95.0244140625,17c5b68ef1e2a71ad032c299f3e5c12f4163770035c501e59ee2b223be5ed0e8,Saved

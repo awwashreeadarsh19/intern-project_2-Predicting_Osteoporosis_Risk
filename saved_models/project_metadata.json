@@ -1,0 +1,42 @@
+{
+    "project_title": "Predicting Osteoporosis Risk",
+    "organization": "First Quadrant Labs",
+    "model_version": "1.0.0",
+    "created_at": "2026-12-01T16:19:53.528286+00:00",
+    "task": "Binary classification of recorded osteoporosis status",
+    "target_variable": "Osteoporosis",
+    "target_mapping": {
+        "0": "No Osteoporosis",
+        "1": "Osteoporosis"
+    },
+    "primary_model": "Primary_Model",
+    "training_observations": 1565,
+    "test_observations": 393,
+    "optimization_metric": "F1-score",
+    "primary_nested_oof_f1": 0.9057,
+    "primary_unseen_age_f1": 0.7729,
+    "primary_overlapping_age_test_recall": 0.3774,
+    "primary_overlapping_age_test_f1": 0.5479,
+    "clinical_validation": false,
+    "intended_use": "Research and educational demonstration only",
+    "limitations": [
+        "Age-related class separation in the dataset.",
+        "All dataset observations above age 38 are positive.",
+        "Non-monotonic age-specific prediction patterns.",
+        "Limited performance on previously unseen ages.",
+        "Low recall among observations aged 18 to 38.",
+        "Repeated and inconsistent patient identifiers.",
+        "Inconsistent hormonal status combinations.",
+        "Balanced class distribution may not reflect population prevalence.",
+        "No longitudinal information.",
+        "No independent external clinical validation.",
+        "Full-dataset EDA preceded the train-test split."
+    ],
+    "software_versions": {
+        "python": "3.10.20",
+        "numpy": "2.2.6",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.6.0"
+    }
+}

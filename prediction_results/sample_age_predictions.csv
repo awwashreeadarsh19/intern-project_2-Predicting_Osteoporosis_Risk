@@ -1,0 +1,16 @@
+Age,Predicted Class,Predicted Status,Estimated Positive Probability,Estimated Negative Probability,Classification Threshold,Model,Model Role,Number of Predictors,Research Warning
+18,0,Predicted No Osteoporosis,0.14655172413793102,0.853448275862069,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+19,0,Predicted No Osteoporosis,0.08333333333333333,0.9166666666666666,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+20,0,Predicted No Osteoporosis,0.10588235294117647,0.8941176470588236,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+24,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+25,0,Predicted No Osteoporosis,0.24444444444444444,0.7555555555555555,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+28,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+30,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+35,0,Predicted No Osteoporosis,0.21951219512195122,0.7804878048780488,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+38,0,Predicted No Osteoporosis,0.23076923076923078,0.7692307692307692,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+39,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+45,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+55,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+65,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+75,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.
+90,1,Predicted Osteoporosis,1.0,0.0,0.5,Decision Tree,Primary_Model,1,Dataset-specific research prediction. Not a clinical diagnosis or future disease risk estimate.

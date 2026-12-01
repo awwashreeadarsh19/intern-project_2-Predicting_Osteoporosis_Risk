@@ -1,0 +1,100 @@
+{
+    "Age": {
+        "type": "integer",
+        "minimum": 18,
+        "maximum": 90
+    },
+    "Gender": {
+        "type": "categorical",
+        "allowed_values": [
+            "Female",
+            "Male"
+        ]
+    },
+    "Hormonal Changes": {
+        "type": "categorical",
+        "allowed_values": [
+            "Normal",
+            "Postmenopausal"
+        ]
+    },
+    "Family History": {
+        "type": "categorical",
+        "allowed_values": [
+            "No",
+            "Yes"
+        ]
+    },
+    "Race/Ethnicity": {
+        "type": "categorical",
+        "allowed_values": [
+            "African American",
+            "Asian",
+            "Caucasian"
+        ]
+    },
+    "Body Weight": {
+        "type": "categorical",
+        "allowed_values": [
+            "Normal",
+            "Underweight"
+        ]
+    },
+    "Calcium Intake": {
+        "type": "categorical",
+        "allowed_values": [
+            "Adequate",
+            "Low"
+        ]
+    },
+    "Vitamin D Intake": {
+        "type": "categorical",
+        "allowed_values": [
+            "Insufficient",
+            "Sufficient"
+        ]
+    },
+    "Physical Activity": {
+        "type": "categorical",
+        "allowed_values": [
+            "Active",
+            "Sedentary"
+        ]
+    },
+    "Smoking": {
+        "type": "categorical",
+        "allowed_values": [
+            "No",
+            "Yes"
+        ]
+    },
+    "Alcohol Consumption": {
+        "type": "categorical",
+        "allowed_values": [
+            "Moderate",
+            "None"
+        ]
+    },
+    "Medical Conditions": {
+        "type": "categorical",
+        "allowed_values": [
+            "Hyperthyroidism",
+            "None",
+            "Rheumatoid Arthritis"
+        ]
+    },
+    "Medications": {
+        "type": "categorical",
+        "allowed_values": [
+            "Corticosteroids",
+            "None"
+        ]
+    },
+    "Prior Fractures": {
+        "type": "categorical",
+        "allowed_values": [
+            "No",
+            "Yes"
+        ]
+    }
+}

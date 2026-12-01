@@ -1,0 +1,11 @@
+Validation Check,Result
+Original training features,14.0
+Transformed training features,29.0
+Original training observations,1565.0
+Transformed training observations,1565.0
+Missing values after preprocessing,0.0
+Infinite values after preprocessing,0.0
+Non-numerical columns after preprocessing,0.0
+Duplicate transformed column names,0.0
+Scaled Age mean,1.452866935739502e-16
+Scaled Age standard deviation,1.0

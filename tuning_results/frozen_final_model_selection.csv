@@ -1,0 +1,6 @@
+Role,Experiment,Model,Number of Features,Threshold,Selection Status
+Primary_Model,C_Age_Only,Decision Tree,1,0.5,Frozen Before Test Evaluation
+Age_Only_Comparison,C_Age_Only,Random Forest,1,0.5,Frozen Before Test Evaluation
+Multivariable_Alternative,B_Without_Hormonal,Decision Tree,13,0.5,Frozen Before Test Evaluation
+Full_Feature_Reference,A_All_Features,Decision Tree,14,0.5,Frozen Before Test Evaluation
+Recall_Oriented_Alternative,C_Age_Only,Random Forest,1,0.16,Frozen Before Test Evaluation

@@ -1,0 +1,6 @@
+Experiment,Model,Training Observations,Training Time (Seconds)
+A_All_Features,Dummy Classifier,1565,0.4435267448425293
+A_All_Features,Logistic Regression,1565,0.21558570861816406
+A_All_Features,Decision Tree,1565,0.17941069602966309
+A_All_Features,Random Forest,1565,1.684802770614624
+A_All_Features,SVC,1565,0.23976445198059082

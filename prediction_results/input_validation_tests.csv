@@ -1,0 +1,12 @@
+Test Case,Input,Expected Valid,Actual Valid,Status,Message
+Valid Age,{'Age': 55},True,True,Passed,Prediction generated successfully.
+Negative Age,{'Age': -10},False,False,Passed,Age must be between 18 and 90.
+Age Above Range,{'Age': 150},False,False,Passed,Age must be between 18 and 90.
+Non-Numeric Age,{'Age': 'Unknown'},False,False,Passed,Age must be numeric.
+Decimal Age,{'Age': 35.5},False,False,Passed,Age must contain integer values.
+Missing Age,{},False,False,Passed,Input data cannot be empty.
+Null Age,{'Age': None},False,False,Passed,Missing values detected in Age.
+Infinite Age,{'Age': inf},False,False,Passed,Age contains non-finite values.
+Boolean Age,{'Age': True},False,False,Passed,Age must be a numeric integer.
+Lower Age Boundary,{'Age': 18},True,True,Passed,Prediction generated successfully.
+Upper Age Boundary,{'Age': 90},True,True,Passed,Prediction generated successfully.

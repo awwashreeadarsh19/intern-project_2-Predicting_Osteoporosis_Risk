@@ -1,0 +1,19 @@
+Metric,Result
+Model,Decision Tree
+Feature Configuration,C_Age_Only
+Number of Predictors,1
+Threshold,0.5
+Test Observations,393
+Accuracy,0.916
+Precision,1.0
+Recall,0.8316
+F1-score,0.9081
+Specificity,1.0
+Balanced Accuracy,0.9158
+ROC-AUC,0.9268
+Average Precision,0.95
+MCC,0.844
+True Negative,197
+False Positive,0
+False Negative,33
+True Positive,163

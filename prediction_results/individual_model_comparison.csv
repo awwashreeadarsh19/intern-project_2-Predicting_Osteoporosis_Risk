@@ -1,0 +1,6 @@
+Role,Model,Number of Predictors,Age,Positive Probability,Threshold,Predicted Class,Predicted Status
+Age_Only_Comparison,Random Forest,1,55,1.0,0.5,1,Predicted Osteoporosis
+Full_Feature_Reference,Decision Tree,14,55,1.0,0.5,1,Predicted Osteoporosis
+Multivariable_Alternative,Decision Tree,13,55,1.0,0.5,1,Predicted Osteoporosis
+Primary_Model,Decision Tree,1,55,1.0,0.5,1,Predicted Osteoporosis
+Recall_Oriented_Alternative,Random Forest,1,55,1.0,0.16,1,Predicted Osteoporosis

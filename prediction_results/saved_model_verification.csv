@@ -1,0 +1,6 @@
+Role,Observations,Prediction Agreement (%),Identical Predictions,Matching Probabilities,Maximum Probability Difference,Threshold Preserved,Features Preserved,Verification Status
+Primary_Model,393,100.0,True,True,0.0,True,True,Passed
+Age_Only_Comparison,393,100.0,True,True,0.0,True,True,Passed
+Multivariable_Alternative,393,100.0,True,True,0.0,True,True,Passed
+Full_Feature_Reference,393,100.0,True,True,0.0,True,True,Passed
+Recall_Oriented_Alternative,393,100.0,True,True,0.0,True,True,Passed

@@ -1,0 +1,4 @@
+Dataset,Total,No Osteoporosis,Osteoporosis,No Osteoporosis (%),Osteoporosis (%)
+Full Dataset,1958,979,979,50.0,50.0
+Training Set,1565,782,783,49.96805111821086,50.031948881789134
+Testing Set,393,197,196,50.12722646310432,49.87277353689568

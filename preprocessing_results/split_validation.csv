@@ -1,0 +1,8 @@
+Validation Check,Result
+Overlapping row indices,0
+Overlapping predictor profile groups,0
+Training observations,1565
+Testing observations,393
+Total observations retained,1958
+Identifier included in training,False
+Target included in training,False

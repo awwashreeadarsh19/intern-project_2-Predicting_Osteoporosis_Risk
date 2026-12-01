@@ -1,0 +1,35 @@
+Component,Result
+Training observations,1565
+Held-out test observations,393
+Baseline models evaluated,5
+Tuned models evaluated,16
+Frozen model configurations evaluated,5
+Final primary model,Decision Tree
+Primary feature configuration,C_Age_Only
+Primary number of predictors,1
+Primary classification threshold,0.5
+Primary nested OOF F1,0.9057
+Primary test accuracy,0.916
+Primary test precision,1.0
+Primary test recall,0.8316
+Primary test F1,0.9081
+Primary test specificity,1.0
+Primary test balanced accuracy,0.9158
+Primary test ROC-AUC,0.9268
+Primary test average precision,0.95
+Primary test MCC,0.844
+Primary true negatives,197
+Primary false positives,0
+Primary false negatives,33
+Primary true positives,163
+Overlapping-age test observations,250
+Primary overlapping-age recall,0.3774
+Primary overlapping-age F1,0.5479
+Multivariable alternative test F1,0.9
+Multivariable alternative test recall,0.8265
+Recall-oriented alternative test recall,0.9031
+Recall-oriented alternative test F1,0.8369
+Test data used for hyperparameter tuning,No
+Test data used for threshold selection,No
+Primary model changed after test evaluation,No
+Final held-out test evaluation,Completed

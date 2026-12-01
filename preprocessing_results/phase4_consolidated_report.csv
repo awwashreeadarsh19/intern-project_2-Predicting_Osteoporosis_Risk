@@ -1,0 +1,19 @@
+Component,Result
+Total observations,1958
+Original predictors,14
+Numerical predictors,1
+Categorical predictors,13
+Engineered predictors,3
+Feature configurations,7
+Unique full predictor profiles,1952
+Training observations,1565
+Testing observations,393
+Training percentage,79.93
+Testing percentage,20.07
+Overlapping profile groups,0
+Cross-validation folds,5
+Encoded baseline features,29
+Missing values after preprocessing,0
+Prepared model pipelines,35
+Primary evaluation metric,f1
+Random state,42

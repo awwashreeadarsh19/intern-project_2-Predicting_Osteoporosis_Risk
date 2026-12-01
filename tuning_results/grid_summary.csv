@@ -1,0 +1,5 @@
+Model,Parameter Combinations,CV Folds,Feature Configurations,Total CV Fits
+Logistic Regression,24,5,4,480
+Decision Tree,288,5,4,5760
+Random Forest,144,5,4,2880
+SVC,42,5,4,840
